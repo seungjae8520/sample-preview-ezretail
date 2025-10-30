@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>대리점 관리 - EzNet Admin</title>
+    <link rel="stylesheet" href="./common.css">
+</head>
+<body>
+    <!-- 상단 네비게이션 -->
+    <div class="top-nav">
+        <div class="logo">EzNet Admin</div>
+        <div class="user-menu">
+            <div class="dropdown">
+                <button class="dropdown-toggle">관리자 ▼</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="page-title" style="margin-bottom: 20px;">대리점 관리</div>
+
+        <!-- 통계 -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-number">8</div>
+                <div class="stat-label">활성 대리점</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">156</div>
+                <div class="stat-label">총 소개 건수</div>
+            </div>
+        </div>
+
+        <!-- 대리점 목록 -->
+        <div class="section">
+            <div class="section-title">대리점 목록</div>
+
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>대리점명</th>
+                        <th>연락처</th>
+                        <th>소개건수</th>
+                        <th>총 소개비</th>
+                        <th>관리</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>홍길동</td>
+                        <td>010-1234-5678</td>
+                        <td>12건</td>
+                        <td>240,000원</td>
+                        <td><button class="btn btn-small btn-primary">상세</button></td>
+                    </tr>
+                    <tr>
+                        <td>김철수</td>
+                        <td>010-2345-6789</td>
+                        <td>25건</td>
+                        <td>500,000원</td>
+                        <td><button class="btn btn-small btn-primary">상세</button></td>
+                    </tr>
+                    <tr>
+                        <td>이영희</td>
+                        <td>010-3456-7890</td>
+                        <td>8건</td>
+                        <td>160,000원</td>
+                        <td><button class="btn btn-small btn-primary">상세</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- 대리점 상세 (클릭 시 표시) -->
+        <div class="section" style="display: none;">
+            <div class="section-title">대리점 상세 정보 - 홍길동</div>
+
+            <div style="margin-bottom: 20px; padding: 15px; background: var(--light-gray); border-radius: 8px;">
+                <div style="margin-bottom: 8px;"><span class="text-muted">이름:</span> 홍길동</div>
+                <div style="margin-bottom: 8px;"><span class="text-muted">아이디:</span> hong123</div>
+                <div style="margin-bottom: 8px;"><span class="text-muted">연락처:</span> 010-1234-5678</div>
+                <div style="margin-bottom: 8px;"><span class="text-muted">이메일:</span> hong@example.com</div>
+                <div style="margin-bottom: 8px;"><span class="text-muted">정산계좌:</span> 신한은행 110-123-456789 (홍길동)</div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">12</div>
+                    <div class="stat-label">총 소개 건수</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">240,000</div>
+                    <div class="stat-label">총 소개비</div>
+                </div>
+            </div>
+
+            <div style="margin-top: 20px;">
+                <div class="section-title">소개 내역</div>
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th>구매일</th>
+                            <th>구매자</th>
+                            <th>주문번호</th>
+                            <th>소개비</th>
+                            <th>지급상태</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>2025.01.30</td>
+                            <td>김**</td>
+                            <td>ORD20250130001</td>
+                            <td>20,000원</td>
+                            <td><span class="badge badge-success">지급완료</span></td>
+                        </tr>
+                        <tr>
+                            <td>2025.01.29</td>
+                            <td>이**</td>
+                            <td>ORD20250129005</td>
+                            <td>20,000원</td>
+                            <td><span class="badge badge-warning">지급대기</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <button class="btn btn-outline">목록으로 돌아가기</button>
+        </div>
+
+        <a href="./admin-home.html" class="btn btn-outline">관리자 홈으로</a>
+    </div>
+
+    <div class="preview-note">PREVIEW</div>
+</body>
+</html>

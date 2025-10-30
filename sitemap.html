@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EzNet 사이트맵 - 프리뷰</title>
+    <link rel="stylesheet" href="./common.css">
+    <style>
+        .page-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .page-card {
+            background: white;
+            border: 2px solid var(--border);
+            border-radius: 12px;
+            padding: 20px;
+            text-decoration: none;
+            color: var(--dark);
+            transition: all 0.3s;
+            display: block;
+        }
+
+        .page-card:hover {
+            border-color: var(--primary);
+            box-shadow: 0 4px 12px rgba(79, 70, 229, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .page-card-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+
+        .page-card-desc {
+            font-size: 14px;
+            color: var(--gray);
+            line-height: 1.5;
+        }
+
+        .category-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid var(--primary);
+        }
+
+        @media (max-width: 768px) {
+            .page-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">EzNet</div>
+        <div class="page-title">사이트맵 - 전체 페이지 프리뷰</div>
+    </header>
+
+    <div class="container">
+        <div class="alert alert-info" style="margin-bottom: 30px;">
+            이 페이지는 개발 전 동업자 검토용 프리뷰입니다. 각 페이지의 레이아웃 구조만 확인할 수 있습니다.
+        </div>
+
+        <!-- 고객 페이지 -->
+        <div class="section">
+            <div class="category-title">👤 고객 페이지 (Customer Pages)</div>
+            <div class="page-grid">
+                <a href="./index.html" class="page-card">
+                    <div class="page-card-title">1. 랜딩 페이지</div>
+                    <div class="page-card-desc">벤톡 패치 소개 및 회원가입 유도 페이지</div>
+                </a>
+
+                <a href="./signup.html" class="page-card">
+                    <div class="page-card-title">2. 회원가입</div>
+                    <div class="page-card-desc">이용정보 및 개인정보 입력 양식</div>
+                </a>
+
+                <a href="./signup-complete.html" class="page-card">
+                    <div class="page-card-title">3. 회원가입 완료</div>
+                    <div class="page-card-desc">가입 완료 안내 및 로그인 유도</div>
+                </a>
+
+                <a href="./login.html" class="page-card">
+                    <div class="page-card-title">4. 로그인</div>
+                    <div class="page-card-desc">아이디/비밀번호 로그인 페이지</div>
+                </a>
+
+                <a href="./order.html" class="page-card">
+                    <div class="page-card-title">5. 상품 구매</div>
+                    <div class="page-card-desc">벤톡 패치 구매 및 결제 페이지</div>
+                </a>
+
+                <a href="./my-orders.html" class="page-card">
+                    <div class="page-card-title">6. 내 구매현황</div>
+                    <div class="page-card-desc">주문 내역 및 배송 현황 확인</div>
+                </a>
+            </div>
+        </div>
+
+        <!-- 대리점 페이지 -->
+        <div class="section">
+            <div class="category-title">🏪 대리점 페이지 (Dealer Pages)</div>
+            <div class="page-grid">
+                <a href="./dealer-apply.html" class="page-card">
+                    <div class="page-card-title">7. 대리점 신청</div>
+                    <div class="page-card-desc">대리점 소개 및 계좌정보 입력</div>
+                </a>
+
+                <a href="./dealer-pending.html" class="page-card">
+                    <div class="page-card-title">8. 신청 대기</div>
+                    <div class="page-card-desc">대리점 승인 대기 현황 페이지</div>
+                </a>
+
+                <a href="./dealer-dashboard.html" class="page-card">
+                    <div class="page-card-title">9. 대리점 대시보드</div>
+                    <div class="page-card-desc">판매 링크, QR코드, 소개 내역 확인</div>
+                </a>
+            </div>
+        </div>
+
+        <!-- 관리자 페이지 -->
+        <div class="section">
+            <div class="category-title">⚙️ 관리자 페이지 (Admin Pages)</div>
+            <div class="page-grid">
+                <a href="./admin-login.html" class="page-card">
+                    <div class="page-card-title">10. 관리자 로그인</div>
+                    <div class="page-card-desc">관리자 전용 로그인 페이지</div>
+                </a>
+
+                <a href="./admin-home.html" class="page-card">
+                    <div class="page-card-title">11. 관리자 홈</div>
+                    <div class="page-card-desc">전체 대시보드 및 주문 관리</div>
+                </a>
+
+                <a href="./admin-dealers.html" class="page-card">
+                    <div class="page-card-title">12. 대리점 관리</div>
+                    <div class="page-card-desc">대리점 목록 및 상세 정보 관리</div>
+                </a>
+
+                <a href="./admin-dealer-applications.html" class="page-card">
+                    <div class="page-card-title">13. 대리점 신청 관리</div>
+                    <div class="page-card-desc">신청 승인/거절 처리</div>
+                </a>
+            </div>
+        </div>
+
+        <!-- 시스템 흐름도 -->
+        <div class="section">
+            <div class="category-title">📊 시스템 흐름도</div>
+            <div style="padding: 20px; background: var(--light-gray); border-radius: 8px; line-height: 2;">
+                <strong>고객 흐름:</strong><br>
+                랜딩 → 회원가입 → 로그인 → 상품구매 → 내 구매현황<br><br>
+
+                <strong>대리점 전환 흐름:</strong><br>
+                상품구매 → (팝업) 대리점 신청 → 신청 대기 → (승인 후) 대리점 대시보드<br><br>
+
+                <strong>관리자 흐름:</strong><br>
+                관리자 로그인 → 관리자 홈 → 주문 관리 / 대리점 관리 / 신청 관리
+            </div>
+        </div>
+
+        <!-- 기획서 링크 -->
+        <div class="section">
+            <div class="section-title">📄 관련 문서</div>
+            <div style="display: grid; gap: 10px;">
+                <a href="../제작용 기획서 (3차 심플버전 완전판).md" class="btn btn-outline">제작용 기획서 보기</a>
+                <a href="../3차_심플버전_시각화.html" class="btn btn-outline">시각화 문서 보기</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="preview-note">PREVIEW - SITEMAP</div>
+</body>
+</html>

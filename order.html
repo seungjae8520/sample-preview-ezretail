@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>상품 구매 - EzNet</title>
+    <link rel="stylesheet" href="./common.css">
+</head>
+<body>
+    <!-- 상단 네비게이션 -->
+    <div class="top-nav">
+        <div class="logo">EzNet</div>
+        <div class="user-menu">
+            <div class="dropdown">
+                <button class="dropdown-toggle">홍길동님 👤 ▼</button>
+                <!-- 드롭다운 메뉴: 로그아웃, 내 구매현황, 상품 보기, (대리점 메뉴)* -->
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="page-title" style="margin-bottom: 20px;">상품 구매</div>
+
+        <!-- 상품 이미지 및 정보 -->
+        <div class="section">
+            <div class="img-placeholder" style="margin-bottom: 20px;">
+                [벤톡패치 이미지]
+            </div>
+            <div style="margin-bottom: 10px;">
+                <div style="font-weight: 600; font-size: 18px; margin-bottom: 5px;">상품명: 벤톡패치 (2세트 - 24패치)</div>
+                <div style="font-size: 24px; font-weight: 700; color: var(--primary);">판매가: 80,000원</div>
+            </div>
+        </div>
+
+        <!-- 수량 선택 -->
+        <div class="section">
+            <div class="section-title">구매 수량</div>
+            <div style="display: flex; gap: 10px; align-items: center; margin-bottom: 10px;">
+                <select class="form-select" style="width: 120px;">
+                    <option>1 세트</option>
+                    <option>2 세트</option>
+                    <option>3 세트</option>
+                </select>
+            </div>
+            <div style="font-size: 18px; font-weight: 600;">총 금액: <span style="color: var(--primary);">80,000원</span></div>
+        </div>
+
+        <!-- 결제 방식 선택 -->
+        <div class="section">
+            <div class="section-title">결제 방식 선택</div>
+            <div class="radio-group">
+                <div class="radio-option">
+                    <input type="radio" id="bank" name="payment" checked>
+                    <label for="bank">( ) 계좌이체</label>
+                </div>
+                <div class="radio-option">
+                    <input type="radio" id="card" name="payment">
+                    <label for="card">( ) 수기웹 결제</label>
+                </div>
+            </div>
+
+            <!-- 계좌이체 선택 시 -->
+            <div id="bank-form" class="payment-form">
+                <div class="alert alert-info" style="margin-top: 15px;">
+                    <strong>입금 계좌 정보</strong><br>
+                    은행: 신한은행<br>
+                    계좌번호: 110-123-456789<br>
+                    예금주: 이지웍스<br><br>
+                    <div class="form-group" style="margin-top: 10px;">
+                        <label class="form-label">입금자명</label>
+                        <input type="text" class="form-input" placeholder="입금자명 입력">
+                    </div>
+                    <div class="text-muted" style="font-size: 13px; margin-top: 10px;">
+                        ⚠️ 주의: 입금자명과 실제 송금자명이 다를 경우 확인이 지연될 수 있습니다.
+                    </div>
+                </div>
+            </div>
+
+            <!-- 수기웹 결제 선택 시 -->
+            <div id="card-form" class="payment-form" style="display: none;">
+                <div style="background: #fff9e6; border: 2px solid var(--warning); border-radius: 8px; padding: 20px; margin-top: 15px;">
+                    <strong style="display: block; margin-bottom: 15px; font-size: 16px;">카드 정보 입력</strong>
+
+                    <div class="form-group">
+                        <label class="form-label">*카드번호</label>
+                        <input type="text" class="form-input" placeholder="____-____-____-____" maxlength="19">
+                    </div>
+
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                        <div class="form-group">
+                            <label class="form-label">*유효기간 (년)</label>
+                            <input type="text" class="form-input" placeholder="__" maxlength="2">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">*유효기간 (월)</label>
+                            <input type="text" class="form-input" placeholder="__" maxlength="2">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">*할부</label>
+                        <select class="form-select">
+                            <option value="00">일시불</option>
+                            <option value="02">2개월</option>
+                            <option value="03">3개월</option>
+                            <option value="06">6개월</option>
+                            <option value="12">12개월</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">*카드 비밀번호 (앞 2자리)</label>
+                        <input type="password" class="form-input" placeholder="**" maxlength="2">
+                    </div>
+
+                    <div class="alert alert-warning" style="margin-top: 15px; font-size: 13px;">
+                        🔒 <strong>보안 안내</strong><br>
+                        카드 정보는 결제 처리 중에만 임시 저장되며, 결제 완료 후 즉시 영구 삭제됩니다.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 배송 주소 입력 -->
+        <div class="section">
+            <div class="section-title">배송 주소 입력</div>
+            <div class="form-group">
+                <label class="form-label">*주소</label>
+                <input type="text" class="form-input" placeholder="주소 입력">
+            </div>
+            <div class="form-group">
+                <label class="form-label">*상세주소</label>
+                <input type="text" class="form-input" placeholder="상세주소 입력">
+            </div>
+        </div>
+
+        <!-- 총 결제 금액 -->
+        <div class="section" style="background: var(--light-gray);">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <div style="font-size: 18px; font-weight: 600;">총 결제 금액</div>
+                <div style="font-size: 28px; font-weight: 700; color: var(--primary);">80,000원</div>
+            </div>
+        </div>
+
+        <!-- 대리점 신청 유도 배너 (주문 전 표시) -->
+        <div class="section" style="background: linear-gradient(135deg, var(--primary), var(--secondary)); color: white; border-radius: 12px; padding: 25px; text-align: center;">
+            <div style="font-size: 22px; font-weight: 700; margin-bottom: 10px;">💰 이 제품으로 돈 벌 수 있어요!</div>
+            <p style="margin-bottom: 15px; line-height: 1.6;">
+                구매 후 효과를 보셨다면, 지인에게 추천하고<br>
+                <strong style="font-size: 20px;">추천 1건당 20,000원</strong>을 받으세요!
+            </p>
+            <a href="./dealer-apply.html" class="btn" style="background: white; color: var(--primary); font-weight: 600; border: none; margin-bottom: 10px;">
+                대리점 신청하고 소개비 받기 →
+            </a>
+            <div style="font-size: 13px; opacity: 0.9;">
+                ※ 구매 후에도 언제든 신청 가능합니다
+            </div>
+        </div>
+
+        <!-- 주문 버튼 -->
+        <button class="btn btn-primary">주문하기</button>
+        <a href="./my-orders.html" class="text-link text-center" style="display: block; margin-top: 15px;">내 구매현황 보기</a>
+    </div>
+
+    <!-- 대리점 신청 팝업 (주문 완료 후 표시) -->
+    <!-- 실제 개발 시 JavaScript로 주문 완료 후 자동으로 표시 -->
+    <!--
+    <div class="popup-overlay" style="display: none;">
+        <div class="popup">
+            <div class="popup-title" style="font-size: 24px; font-weight: 700; margin-bottom: 20px;">🎉 주문이 완료되었습니다!</div>
+            <div class="popup-content">
+                <p style="font-size: 18px; margin-bottom: 15px;">이 상품의 효과를 보셨다면,<br>지인에게 추천하실 의향이 있다면?</p>
+                <p style="font-size: 24px; font-weight: 700; color: var(--primary); margin-bottom: 10px;">💰 소개하고 2만원 받자!</p>
+                <p style="margin-bottom: 20px;">추천할 때마다 20,000원을<br>당일 지급해드립니다.</p>
+            </div>
+            <a href="./dealer-apply.html" class="btn btn-primary" style="margin-bottom: 10px;">자세히 보기 ></a>
+            <button class="btn btn-outline">나중에</button>
+        </div>
+    </div>
+    -->
+
+    <div class="preview-note">PREVIEW</div>
+
+    <script>
+        // 결제 방식 선택 시 폼 전환
+        const bankRadio = document.getElementById('bank');
+        const cardRadio = document.getElementById('card');
+        const bankForm = document.getElementById('bank-form');
+        const cardForm = document.getElementById('card-form');
+
+        bankRadio.addEventListener('change', function() {
+            if (this.checked) {
+                bankForm.style.display = 'block';
+                cardForm.style.display = 'none';
+            }
+        });
+
+        cardRadio.addEventListener('change', function() {
+            if (this.checked) {
+                bankForm.style.display = 'none';
+                cardForm.style.display = 'block';
+            }
+        });
+    </script>
+</body>
+</html>

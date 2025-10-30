@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>내 구매현황 - EzNet</title>
+    <link rel="stylesheet" href="./common.css">
+</head>
+<body>
+    <!-- 상단 네비게이션 -->
+    <div class="top-nav">
+        <div class="logo">EzNet</div>
+        <div class="user-menu">
+            <div class="dropdown">
+                <button class="dropdown-toggle">홍길동님 👤 ▼</button>
+                <!-- 드롭다운 메뉴: 로그아웃, 내 구매현황, 상품 보기, (대리점 메뉴)* -->
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="page-title" style="margin-bottom: 20px;">내 구매현황</div>
+
+        <!-- 주문 내역 1 -->
+        <div class="section">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                <div>
+                    <div style="font-weight: 600; margin-bottom: 5px;">주문번호: ORD20250130001</div>
+                    <div class="text-muted" style="font-size: 14px;">2025.01.30 14:23</div>
+                </div>
+                <span class="badge badge-warning">입금대기중</span>
+            </div>
+
+            <div style="padding-top: 15px; border-top: 1px solid var(--border);">
+                <div style="margin-bottom: 8px;">
+                    <span class="text-muted">상품:</span> 벤톡 패치 2SET
+                </div>
+                <div style="margin-bottom: 8px;">
+                    <span class="text-muted">수량:</span> 1개
+                </div>
+                <div style="margin-bottom: 8px;">
+                    <span class="text-muted">결제금액:</span> <strong>80,000원</strong>
+                </div>
+                <div style="margin-bottom: 8px;">
+                    <span class="text-muted">결제방식:</span> 계좌이체
+                </div>
+            </div>
+
+            <div class="alert alert-info" style="margin-top: 15px;">
+                입금 확인 중입니다. 입금 완료 후 배송이 시작됩니다.
+            </div>
+        </div>
+
+        <!-- 주문 내역 2 -->
+        <div class="section">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                <div>
+                    <div style="font-weight: 600; margin-bottom: 5px;">주문번호: ORD20250128003</div>
+                    <div class="text-muted" style="font-size: 14px;">2025.01.28 10:15</div>
+                </div>
+                <span class="badge badge-success">배송완료</span>
+            </div>
+
+            <div style="padding-top: 15px; border-top: 1px solid var(--border);">
+                <div style="margin-bottom: 8px;">
+                    <span class="text-muted">상품:</span> 벤톡 패치 2SET
+                </div>
+                <div style="margin-bottom: 8px;">
+                    <span class="text-muted">수량:</span> 2개
+                </div>
+                <div style="margin-bottom: 8px;">
+                    <span class="text-muted">결제금액:</span> <strong>160,000원</strong>
+                </div>
+                <div style="margin-bottom: 8px;">
+                    <span class="text-muted">결제방식:</span> 수기결제
+                </div>
+            </div>
+        </div>
+
+        <a href="./order.html" class="btn btn-primary">추가 구매하기</a>
+    </div>
+
+    <div class="preview-note">PREVIEW</div>
+</body>
+</html>

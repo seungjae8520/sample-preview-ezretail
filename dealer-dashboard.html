@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>내 소개 대시보드 - EzNet</title>
+    <link rel="stylesheet" href="./common.css">
+</head>
+<body>
+    <!-- 상단 네비게이션 -->
+    <div class="top-nav">
+        <div class="logo">EzNet</div>
+        <div class="user-menu">
+            <div class="dropdown">
+                <button class="dropdown-toggle">홍길동님 👤 ▼</button>
+                <!-- 드롭다운 메뉴: 로그아웃, 내 구매현황, 상품 보기, [대리점 메뉴 활성화]* -->
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="page-title" style="margin-bottom: 20px;">내 소개 대시보드</div>
+
+        <!-- 통계 카드 -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-number">15명</div>
+                <div class="stat-label">같이 건강해진 사람 수</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">300,000원</div>
+                <div class="stat-label">내가 받은 소개비</div>
+            </div>
+        </div>
+
+        <!-- 판매 링크 -->
+        <div class="section">
+            <div class="section-title">나의 판매 링크</div>
+
+            <div class="form-group">
+                <label class="form-label">판매 URL</label>
+                <div style="display: flex; gap: 10px;">
+                    <input type="text" class="form-input" value="https://eznet.com/?ref=hong123" readonly>
+                    <button class="btn btn-small btn-primary">복사</button>
+                </div>
+            </div>
+
+            <!-- QR 코드 -->
+            <div class="qr-box">
+                [QR 코드 이미지]
+            </div>
+
+            <button class="btn btn-outline">QR 코드 다운로드</button>
+        </div>
+
+        <!-- 소개 내역 -->
+        <div class="section">
+            <div class="section-title">최근 소개 내역</div>
+
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>구매일</th>
+                        <th>구매자</th>
+                        <th>소개비</th>
+                        <th>상태</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2025.01.30</td>
+                        <td>김**</td>
+                        <td>20,000원</td>
+                        <td><span class="badge badge-success">지급완료</span></td>
+                    </tr>
+                    <tr>
+                        <td>2025.01.29</td>
+                        <td>이**</td>
+                        <td>20,000원</td>
+                        <td><span class="badge badge-success">지급완료</span></td>
+                    </tr>
+                    <tr>
+                        <td>2025.01.28</td>
+                        <td>박**</td>
+                        <td>20,000원</td>
+                        <td><span class="badge badge-warning">지급대기</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- 정산 정보 -->
+        <div class="section" style="background: var(--light-gray);">
+            <div class="section-title">정산 계좌 정보</div>
+            <div style="margin-bottom: 8px;">
+                <span class="text-muted">은행:</span> 신한은행
+            </div>
+            <div style="margin-bottom: 8px;">
+                <span class="text-muted">계좌번호:</span> 110-123-456789
+            </div>
+            <div>
+                <span class="text-muted">예금주:</span> 홍길동
+            </div>
+            <button class="btn btn-small btn-outline" style="margin-top: 15px;">계좌 정보 변경</button>
+        </div>
+
+        <a href="./order.html" class="btn btn-primary">추가 구매하기</a>
+    </div>
+
+    <div class="preview-note">PREVIEW</div>
+</body>
+</html>
